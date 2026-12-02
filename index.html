@@ -4,28 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Diego's Coffee Shop - Handcrafted coffee roasted for you. Experience ethically sourced beans and artisan roasting techniques.">
-    <title>Coffee Shop</title>
+    <title>Diego's Coffee Shop | Handcrafted Coffee</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-    <nav>
+    <nav aria-label="Main navigation">
         <div class="logo">Diego's Coffee Shop</div>
         <ul>
-            <li><a href="#">Menu</a></li>
-            <li><a href="#">Our Story</a></li>
-            <li><a href="#">Locations</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#locations">Locations</a></li>
         </ul>
     </nav>
 
     <header class="hero">
     <div class="hero-content">
-        <h1>Handcrafted Coffee, <br> Roasted for You.</h1>
+        <h1>Handcrafted Coffee, Roasted for You.</h1>
         <p>Experience the perfect blend of tradition and taste in every cup.</p>
         
         <div class="cta-group">
-            <a href="#" class="btn">View Menu</a>
+            <a href="#menu" class="btn">View Menu</a>
             <div class="ai-prompt">
                 <span class="sparkle-icon">✨</span>
                 <p>Curious? <a href="#">Ask our AI assistant</a> about our menu.</p>
@@ -34,21 +35,70 @@
     </div>
 </header>
 
-    <section class="info">
-        <div class="container">
-            <h2>The Diego Promise</h2>
-            <p>From bean to brew, we prioritize ethically sourced beans and artisan roasting techniques to ensure your morning starts right.</p>
+    <main>
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+            <p class="section-kicker">Made fresh, served with care</p>
+            <h2 id="menu-title">Our Menu</h2>
+            <p>Good coffee, a little something to eat, and no reason to rush.</p>
+        </div>
+        <div class="menu-grid">
+            <section class="menu-card" aria-labelledby="coffee-title">
+                <h3 id="coffee-title">Coffee</h3>
+                <ul class="menu-items">
+                    <li><span>Espresso</span><data value="3.00">$3.00</data></li>
+                    <li><span>Latte</span><data value="4.00">$4.00</data></li>
+                    <li><span>Cappuccino</span><data value="4.50">$4.50</data></li>
+                    <li><span>Iced Coffee</span><data value="3.50">$3.50</data></li>
+                </ul>
+            </section>
+            <section class="menu-card" aria-labelledby="bakery-title">
+                <h3 id="bakery-title">From the Bakery</h3>
+                <ul class="menu-items">
+                    <li><span>Blueberry Muffin</span><data value="2.50">$2.50</data></li>
+                    <li><span>Chocolate Croissant</span><data value="3.00">$3.00</data></li>
+                    <li><span>Bread</span><data value="6.50">$6.50</data></li>
+                </ul>
+            </section>
         </div>
     </section>
+
+    <section class="info" id="story" aria-labelledby="story-title">
+        <div class="container">
+            <p class="section-kicker">A neighborhood dream</p>
+            <h2 id="story-title">The Story Behind Diego's</h2>
+            <p>After years of opening before sunrise at a neighborhood bakery, Diego dreamed of a place where people could slow down over a really good cup of coffee. He saved, learned from local roasters, and opened a small counter with one espresso machine and a simple promise: make every drink with care. That little counter grew into the warm, welcoming coffee shop it is today.</p>
+        </div>
+    </section>
+
+    <section class="locations-section" id="locations" aria-labelledby="locations-title">
+        <div class="locations-content">
+            <div class="section-heading">
+                <p class="section-kicker">Your neighborhood coffee stop</p>
+                <h2 id="locations-title">Come Say Hello</h2>
+                <p>Find a seat, bring a friend, and make yourself at home.</p>
+            </div>
+            <div class="location-grid">
+                <article class="location-card">
+                    <h3>Old Town</h3>
+                    <p>12 Willow Lane<br>Old Town</p>
+                </article>
+                <article class="location-card">
+                    <h3>Riverside</h3>
+                    <p>4 Riverwalk Way<br>Riverside</p>
+                </article>
+                <article class="location-card">
+                    <h3>North Market</h3>
+                    <p>28 Market Square<br>North End</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    </main>
 
     <footer>
         <p>&copy; 2026 Diego's Coffee Shop. All rights reserved.</p>
     </footer>
-
-
-<p>Ask our AI assistant about our menu.</p>
-
-
     <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
 <script src="https://files.bpcontent.cloud/2026/03/11/10/20260311102356-Q4Z37BQV.js" defer></script>
     
